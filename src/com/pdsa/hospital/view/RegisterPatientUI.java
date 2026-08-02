@@ -44,7 +44,7 @@ public class RegisterPatientUI extends JFrame {
         add(new JLabel("  Select Doctor:"));
         comboDoctors = new JComboBox<>();
         // Load doctors dynamically from our In-Memory Database!
-        for (Doctor doc : Database.getInstance().getDoctors()) {
+        for (Doctor doc : Database.getDoctors()) {
             comboDoctors.addItem(doc);
         }
         add(comboDoctors);
