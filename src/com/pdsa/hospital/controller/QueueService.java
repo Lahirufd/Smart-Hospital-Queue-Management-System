@@ -89,4 +89,5 @@ public class QueueService {
     public MaxHeap getEmergencyHeap() { return emergencyHeap; }
     public DoublyLinkedList<Patient> getHistoryList() { return historyList; }
     public int getTotalPatientsServed() { return totalPatientsServed; }
+
 }
